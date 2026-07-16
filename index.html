@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+
+    <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="title" content="PuzzleBooth - Photobooth in Lebanon">
+    <meta name="description"
+        content="PuzzleBooth, your one stop fun photo booth rental in Lebanon! Every party can get more exciting with our photobooth. Hire us for your wedding, birthday or any event. Call Us for party photo booth hire in Lebanon. We pack a whole lot of fun and memories into one mighty box." />
+    <meta name="keywords"
+        content="photo booth, party photobooth lebanon, wedding photo booth, 360 spinner photo booth lebanon, Photo Booth lebanon, photobooth hire, Photobooth hire, 360 spinner, Photo Booth Lebanon, photobooth Lebanon, Photo Booth LEBANON, photobooth rental, 360 spinner rental, photo booths for hire, birthday photobooth, christmas photo booth" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.puzzleslb.com/puzzlebooth/">
+    <meta property="og:title" content="PuzzleBooth - Photobooth in Lebanon">
+    <meta property="og:description" content="PuzzleBooth, your one stop fun photo booth rental in Lebanon! Every party can get more exciting with our photobooth. Hire us for your wedding, birthday or any event. Call Us for party photo booth hire in Lebanon. We pack a whole lot of fun and memories into one mighty box.">
+    <meta property="og:image" content="https://www.puzzleslb.com/puzzlebooth/Images/Mirror_photo_booth_image.webp">
+    
+    <link rel="icon" type="image/png" href="fav.png">
+    <meta name="theme-color" content="#7a7a7a" />
+    <title>PuzzleBooth - Photobooth in Lebanon</title>
+    <link type="text/css" rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/css/bootstrap.min.css"
+        integrity="sha512-rt/SrQ4UNIaGfDyEXZtNcyWvQeOq0QLygHluFQcSjaGB04IxWhal71tKuzP6K8eYXYB6vJV4pHkXcmFGGQ1/0w=="
+        crossorigin="anonymous" />
+    <link type="text/css" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700" />
+    <link type="text/css" rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css"
+        integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous" />
+    <link type="text/css" href="Content/theme.css" rel="stylesheet">
+    <link type="text/css" href="Content/main-template.css" rel="stylesheet">
+    <link type="text/css" href="Content/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+
+    <script>
+        "use strict";
+
+        !function () {
+            var t = window.driftt = window.drift = window.driftt || [];
+            if (!t.init) {
+                if (t.invoked) return void (window.console && console.error && console.error("Drift snippet included twice."));
+                t.invoked = !0, t.methods = ["identify", "config", "track", "reset", "debug", "show", "ping", "page", "hide", "off", "on"],
+                    t.factory = function (e) {
+                        return function () {
+                            var n = Array.prototype.slice.call(arguments);
+                            return n.unshift(e), t.push(n), t;
+                        };
+                    }, t.methods.forEach(function (e) {
+                        t[e] = t.factory(e);
+                    }), t.load = function (t) {
+                        var e = 3e5, n = Math.ceil(new Date() / e) * e, o = document.createElement("script");
+                        o.type = "text/javascript", o.async = !0, o.crossorigin = "anonymous", o.src = "https://js.driftt.com/include/" + n + "/" + t + ".js";
+                        var i = document.getElementsByTagName("script")[0];
+                        i.parentNode.insertBefore(o, i);
+                    };
+            }
+        }();
+        drift.SNIPPET_VERSION = '0.3.1';
+        drift.load('bakc7au94xzv');
+    </script>
+    <!--<script src="//code.tidio.co/6pyfyfwwem7la0wnhkfcp7oyfrvojhki.js" async></script>-->
+    <!-- End of Async Drift Code -->
+
+    <style>
+        .heading {
+            text-align: center;
+            font-size: 2.0em;
+            letter-spacing: 1px;
+            padding: 40px;
+            color: white;
+        }
+
+        .gallery-image {
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .gallery-image img {
+            height: 350px;
+            width: 350px;
+            transform: scale(1.0);
+            transition: transform 0.4s ease;
+        }
+
+        .img-box {
+            box-sizing: content-box;
+            margin: 10px;
+            height: 350px;
+            width: 350px;
+            overflow: hidden;
+            display: inline-block;
+            color: white;
+            position: relative;
+            background-color: white;
+        }
+
+        .caption {
+            position: absolute;
+            bottom: 5px;
+            left: 20px;
+            opacity: 0.0;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .transparent-box {
+            height: 350px;
+            width: 350px;
+            background-color: rgba(0, 0, 0, 0);
+            position: absolute;
+            top: 0;
+            left: 0;
+            transition: background-color 0.3s ease;
+        }
+
+        .img-box:hover img {
+            transform: scale(1.1);
+        }
+
+        .img-box:hover .transparent-box {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        .img-box:hover .caption {
+            transform: translateY(-20px);
+            opacity: 1.0;
+        }
+
+        .img-box:hover {
+            cursor: pointer;
+        }
+
+        .caption>p:nth-child(2) {
+            font-size: 0.8em;
+        }
+
+        .opacity-low {
+            opacity: 0.5;
+        }
+
+        .float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+        }
+
+        .my-float {
+            margin-top: 16px;
+        }
+    </style>
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '671346801774091');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=671346801774091&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+
+<!--body ng-class="cart_class" ng-app="partybox" ng-controller="pbMain"-->
+<body ng-class="cart_class" ng-app="partybox" ng-controller="pbMain">
+    <a href="https://api.whatsapp.com/send?phone=96171189179&text=Hello%21" class="float" target="_blank">
+        <i class="fa fa-whatsapp my-float"></i>
+    </a>
+    <a class="visuallyhidden focusable" href="#content">Skip to content</a>
+    <div id="shopify-section-header" class="shopify-section">
+        <header class="header">
+            <h1 class="col span_2_of_12">
+                <a href="./">
+                    <img src="Images/logolight.png" id="header-logo" alt="Puzzle Booth PhotoBooth"
+                        Title="Photo Booth Lebanon">
+                </a>
+            </h1>
+            <nav id="navigation">
+                <button class="hamburger hamburger--spin" type="button" aria-label="Menu" aria-controls="navigation"
+                    aria-expanded="false">
+                    <span class="hamburger-box">
+                        <span class="hamburger-inner"></span>
+                    </span>
+                </button>
+                <ul id="top-nav" class="inline-list no-bullets">
+                    <li>
+                        <a title="photobooth rental" class="smscroll" href="#home">Home</a>
+                    </li>
+                    <li>
+                        <a title="photobooth prints" class="smscroll" href="#booth">Booths</a>
+                    </li>
+                    <li>
+                        <a title="photobooth mirror" class="smscroll" href="#rates">Rates</a>
+                    </li>
+                    <li>
+                        <a title="retro photobooth" class="smscroll" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li>
+                        <a title="tower photobooth" class="smscroll" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+            <!--<aside>-->
+            <!--    <div>-->
+            <!--        <a class="btn soldout" href="tel:+96171189179">-->
+            <!--            <span>Call Us</span>-->
+            <!--            <strong class="for-price">+961 71 189 179</strong>-->
+            <!--        </a>-->
+            <!--    </div>-->
+            <!--    <div class="cart-toggle1">-->
+            <!--        <a ng-click="openForm('Select Product')" href="javascript:void(0)" class="btn btn--secondary smscroll" style="color: #FFFFFF">Book Now</a>-->
+            <!--    </div>-->
+            <!--</aside>-->
+        </header>
+    </div>
+    <main id="content" class="main-content">
+        <section class="fullsize-hero" id="home">
+            <h2 class="visuallyhidden">We Are PuzzleBooth</h2>
+            <article class="wrapper full">
+                <h2>
+                    <span>
+                        <span data-animation-delay="300" data-animation-type="slideUp" style="color: #FFFFFF">We
+                            Are</span>
+                    </span>
+                    <br />
+                    <span>
+                        <span data-animation-delay="500" data-animation-type="slideUp" style="color: #FFFFFF">
+                            <strong style="color: #aaa">PuzzleBooth</strong>.
+                        </span>
+                    </span>
+                    <br />
+
+                    <p id="typed-style">
+                        Let's
+                        <span id="typed"></span>
+                    </p>
+                </h2>
+            </article>
+            <video loop muted playsinline autoplay class="bannerVideo"
+                poster="https://websites-cdn.s3.eu-central-1.amazonaws.com/partybox.ae/images/poster.jpg">
+                <source src="puzzlebooth.webm"
+                    type="video/webm" />
+            </video>
+            <div class="bannerOverlay">
+            </div>
+        </section>
+        <section class="for-tablet padding-fix">
+            <h2 class="visuallyhidden">We Are PuzzleBooth</h2>
+            <a href="tel:+96171189179" target="_blank" rel="noreferrer"
+                class="btn btn--secondary toggle-calendly tabCall">
+                Call Us
+                <strong>+961 71 189 179</strong>
+            </a>
+            <div class="cart-toggle">
+                <a class="btn soldout booknow tabBoknow" href="#">
+                    <span class="">Book Now</span>
+                </a>
+            </div>
+        </section>
+        <section class="highlight-cta press">
+            <h2 class="visuallyhidden">
+                A pocket-friendly photo booth
+                <strong>PuzzleBooth</strong>
+            </h2>
+            <h2 class="header-title">#1 Photo booth provider in Lebanon</h1>
+            <h3 class="header-title">
+                <span data-animation-delay="300" data-animation-type="fadeIn">
+                    A Lebanese photo booth company, specializing in photo and video booths that offer a memorable and fun experience. Allow your guests to capture and save their cherished moments with our state-of-the-art photo booths.
+                </span>
+            </h3>
+        </section>
+
+        <section class="section group section-feature" id="booth">
+            <h2 class="visuallyhidden">Tower Booth</h2>
+            <article>
+                <div class="inner">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>Tower</strong>
+                            </span>
+                        </span>
+                        <br />
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Photo Booth</span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="400" data-animation-type="fadeIn">
+                        The sleek designed tower booth. A frameless photo booth and a red carpet will give a
+                        luxurious style for your weddding. This photo booth is an interactive photo booth suitable for
+                        wedding ceremonies, birthdays, and all kinds of events.
+                    <ul>
+                        <li>Unlimited photo prints</li>
+                        <li>Full time assistance (2 operators)</li>
+                        <li>Customizable on-screen animation</li>
+                        <li>Customizable photo design</li>
+                        <li>Instant sharing (Whatsapp/QR code)</li>
+                        <li>Soft copies of all videos after the event</li>
+                    </ul>
+
+                    </p>
+                    <p data-animation-delay="500" data-animation-type="fadeIn" class="mb-2">
+                        <a class="btn text-link" onclick="playVideo('video360')">Watch video</a>
+                    </p>
+                    <!--<p data-animation-delay="500" data-animation-type="fadeIn">-->
+                    <!--    <a href="brochures/partybox-360.pdf" class="btn text-link btn--arrow" target="_blank">More info</a>-->
+                    <!--</p>-->
+                </div>
+            </article>
+            <aside class="image1">
+                <picture>
+                    <img class="align-center lazyload parallax" src="Images/Tower_photo_booth_image.webp"
+                        data-src="Images/Tower_photo_booth_image.webp" alt="PuzzleBooth PhotoBooth Lebanon">
+                </picture>
+            </aside>
+        </section>
+        <section class="section group section-feature">
+            <h2 class="visuallyhidden">Mirror Booth</h2>
+            <aside class="image2">
+                <picture>
+                    <img class="align-center lazyload parallax" src="Images/Mirror_photo_booth_image.webp"
+                        data-src="Images/Mirror_photo_booth_image.webp" alt="PhotoBooth in Lebanon">
+                </picture>
+            </aside>
+            <article>
+                <div class="inner">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>
+                                    Mirror
+                                </strong>
+                            </span>
+                        </span>
+                        <br />
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Booth</span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="400" data-animation-type="fadeIn">
+                        Our Mirror photo booth is popular in Lebanon . A vintage gold frame and a red carpet will give a
+                        luxurious style for your weddding. This photo booth is an interactive mirror booth suitable for
+                        wedding ceremonies, birthdays, and all kinds of events.
+                    <ul>
+                        <li>Unlimited instant prints.</li>
+                        <li>Custom photo template and screen animation.</li>
+                        <li>Full red carpet setup.</li>
+                        <li>Full-time assistance (2 operators).</li>
+                        <li>More than 50 props and enveloper for each picture.</li>
+                        <li>Soft copy of all photos.</li>
+                        <li>Social sharing via QR code or Whatsapp.</li>
+                    </ul>
+
+                    </p>
+                    <p data-animation-delay="500" data-animation-type="fadeIn" class="mb-2">
+                        <a class="btn text-link" onclick="playVideo('videoMirror')">Watch video</a>
+                    </p>
+                    <!--<p data-animation-delay="500" data-animation-type="fadeIn">-->
+                    <!--    <a href="brochures/partybox-mirror.pdf" class="btn text-link btn--arrow" target="_blank">More info</a>-->
+                    <!--</p>-->
+                </div>
+            </article>
+        </section>
+        <section class="section group section-feature">
+            <h2 class="visuallyhidden">PuzzleBooth 360</h2>
+            <article>
+                <div class="inner">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>360</strong>
+                            </span>
+                        </span>
+                        <br />
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Spinner</span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="400" data-animation-type="fadeIn">
+                        Guests stand on a platform where our camera spins 360 degrees around them creating an awesome
+                        music video in real time! We incorporate slow motion, video effects, and music for your guests
+                        to enjoy. Guests will be able to share the video moments after making it!
+                    <ul>
+                        <li>Unlimited videos</li>
+                        <li>Full time assistance (2 operators)</li>
+                        <li>Customizable video design and background music</li>
+                        <li>Video effects</li>
+                        <li>Instant sharing (Whatsapp/QR code/Email)</li>
+                        <li>Sharing all videos with host after event</li>
+                    </ul>
+
+                    </p>
+                    <p data-animation-delay="500" data-animation-type="fadeIn" class="mb-2">
+                        <a class="btn text-link" onclick="playVideo('video360')">Watch video</a>
+                    </p>
+                    <!--<p data-animation-delay="500" data-animation-type="fadeIn">-->
+                    <!--    <a href="brochures/partybox-360.pdf" class="btn text-link btn--arrow" target="_blank">More info</a>-->
+                    <!--</p>-->
+                </div>
+            </article>
+            <aside class="image1">
+                <picture>
+                    <img class="align-center lazyload parallax" src="Images/360_spinner_booth_image.png"
+                        data-src="Images/360_spinner_booth_image.webp" alt="360 spinner photobooth">
+                </picture>
+            </aside>
+        </section>
+        <section class="section group section-feature">
+            <h2 class="visuallyhidden">Mirror Booth</h2>
+            <aside class="image2">
+                <picture>
+                    <img class="align-center lazyload parallax" src="Images/mosaic_photo_booth_image.png"
+                        data-src="Images/mosaic_photo_booth_image.webp" alt="Mirror photobooth in Lebanon">
+                </picture>
+            </aside>
+            <article>
+                <div class="inner">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>
+                                    Mosaic
+                                </strong>
+                            </span>
+                        </span>
+                        <br />
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Photo Booth</span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="400" data-animation-type="fadeIn">
+                        Guests will not only have their printed picture as a memory, but also their photo as a sticker and will engage in the interactive experience by placing their photo stickers on the mosaic board. The result is a beautiful mosaic picture chosen by you, made out of all the pictures taken during your event!
+                    <ul>
+                        <li>A 50x70 frame</li>
+                        <li>Pre-customized board</li>
+                        <li>Pre-setup for the result photo</li>
+                        <li>Full-time assistance (2 operators).</li>
+                        <li>Soft copy of all photos.</li>
+                        <li>Social sharing via QR code or Whatsapp.</li>
+                    </ul>
+
+                    </p>
+                    <p data-animation-delay="500" data-animation-type="fadeIn" class="mb-2">
+                        <a class="btn text-link" onclick="playVideo('videoMirror')">Watch video</a>
+                    </p>
+                    <!--<p data-animation-delay="500" data-animation-type="fadeIn">-->
+                    <!--    <a href="brochures/partybox-mirror.pdf" class="btn text-link btn--arrow" target="_blank">More info</a>-->
+                    <!--</p>-->
+                </div>
+            </article>
+        </section>
+        <section class="section group section-feature">
+            <h2 class="visuallyhidden">Audio Guestbook</h2>
+            <article>
+                <div class="inner">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>Audio</strong>
+                            </span>
+                        </span>
+                        <br />
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Guestbook</span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="400" data-animation-type="fadeIn">
+                        An awesome alternative guest book for your event allowing your guests to leave you personalised
+                        recorded messages for you to cherish forever.
+                    <ul>
+                        <li>Unlimited voice records.</li>
+                        <li>Table and decoration.</li>
+                        <li>Full-time assistance.</li>
+                        <li>All records are shared with host.</li>
+                    </ul>
+
+                    </p>
+                    <!--<p data-animation-delay="500" data-animation-type="fadeIn" class="mb-2">-->
+                    <!--    <a class="btn text-link" onclick="playVideo('video360')">Watch video</a>-->
+                    <!--</p>-->
+                    <!--<p data-animation-delay="500" data-animation-type="fadeIn">-->
+                    <!--    <a href="brochures/partybox-360.pdf" class="btn text-link btn--arrow" target="_blank">More info</a>-->
+                    <!--</p>-->
+                </div>
+            </article>
+            <aside class="image1">
+                <picture>
+                    <img class="align-center lazyload parallax" src="Images/audioguestbook.webp"
+                        data-src="Images/audioguestbook.webp" alt="audio guestbook">
+                </picture>
+            </aside>
+        </section>
+
+        <!-- <section class="section group section-feature" id="booth">
+            <h2 class="visuallyhidden">PartyBox Original</h2>
+            <article>
+                <div class="inner">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>PartyBox</strong>
+                            </span>
+                        </span>
+                        <br />
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Original</span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="400" data-animation-type="fadeIn">
+                        PartyBox is super powerful and quick to
+                        install. It needs
+                        no assistance thanks to its user-friendly software!
+                    </p>
+                    <p data-animation-delay="500" data-animation-type="fadeIn" class="mb-2">
+                        <a class="btn text-link btn--arrow" onclick="playVideo('videoOriginal')">Watch video</a>
+                    </p>
+                    <p data-animation-delay="500" data-animation-type="fadeIn">
+                        <a href="brochures/partybox-original.pdf" class="btn text-link btn--arrow" target="_blank">More info</a>
+                    </p>
+                </div>
+            </article>
+            <aside class="image1">
+                <picture>
+                    <img class="align-center lazyload parallax" src="https://websites-cdn.s3.eu-central-1.amazonaws.com/partybox.ae/images/original.gif" data-src="https://websites-cdn.s3.eu-central-1.amazonaws.com/partybox.ae/images/original.gif"
+                         alt="Wedding Photo Booth Rental">
+                </picture>
+            </aside>
+        </section> -->
+        <section class="newSection">
+            <div class="container">
+                <center>
+                    <h2>
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Spice up your party </span>
+                        </span>
+                        <br>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>
+                                    with AWESOME
+                                </strong>
+                            </span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="400" data-animation-type="fadeIn">
+                    </p>
+                    <div class="photoBoothSection">
+                        <div class="row no-gutters">
+                            <div class="col-md-3 col-sm-6" style="max-width: 100% !important;">
+                                <!--<p style="font-size: 24px; font-weight: 600; text-align: center;  margin-bottom: 30px;">Boomerang</p>-->
+
+                                <blockquote class="instagram-media" data-instgrm-captioned
+                                    data-instgrm-permalink="https://www.instagram.com/reel/CkHeJVRKmgp/?utm_source=ig_embed&amp;utm_campaign=loading"
+                                    data-instgrm-version="14"
+                                    style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+                                    <div style="padding:16px;"> <a
+                                            href="https://www.instagram.com/reel/CkHeJVRKmgp/?utm_source=ig_embed&amp;utm_campaign=loading"
+                                            style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;"
+                                            target="_blank">
+                                            <div style=" display: flex; flex-direction: row; align-items: center;">
+                                                <div
+                                                    style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;">
+                                                </div>
+                                                <div
+                                                    style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+                                                    <div
+                                                        style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;">
+                                                    </div>
+                                                    <div
+                                                        style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div style="padding: 19% 0;"></div>
+                                            <div style="display:block; height:50px; margin:0 auto 12px; width:50px;">
+                                                <svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1"
+                                                    xmlns="http://www.w3.org/2000/svg"
+                                                    xmlns:xlink="http://www.w3.org/1999/xlink">
+                                                    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                                        <g transform="translate(-511.000000, -20.000000)"
+                                                            fill="#000000">
+                                                            <g>
+                                                                <path
+                                                                    d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631">
+                                                                </path>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </svg>
+                                            </div>
+                                            <div style="padding-top: 8px;">
+                                                <div
+                                                    style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+                                                    View this post on Instagram</div>
+                                            </div>
+                                            <div style="padding: 12.5% 0;"></div>
+                                            <div
+                                                style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+                                                <div>
+                                                    <div
+                                                        style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+                                                    </div>
+                                                    <div
+                                                        style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+                                                    </div>
+                                                    <div
+                                                        style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+                                                    </div>
+                                                </div>
+                                                <div style="margin-left: 8px;">
+                                                    <div
+                                                        style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;">
+                                                    </div>
+                                                    <div
+                                                        style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)">
+                                                    </div>
+                                                </div>
+                                                <div style="margin-left: auto;">
+                                                    <div
+                                                        style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);">
+                                                    </div>
+                                                    <div
+                                                        style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);">
+                                                    </div>
+                                                    <div
+                                                        style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div
+                                                style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;">
+                                                <div
+                                                    style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;">
+                                                </div>
+                                                <div
+                                                    style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;">
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <p
+                                            style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+                                            <a href="https://www.instagram.com/reel/CkHeJVRKmgp/?utm_source=ig_embed&amp;utm_campaign=loading"
+                                                style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;"
+                                                target="_blank">A post shared by 360 Spinner &amp; Mirror Booth
+                                                (@puzzlebooth)</a>
+                                        </p>
+                                    </div>
+                                </blockquote>
+                                <script async src="//www.instagram.com/embed.js"></script>
+
+
+                            </div>
+                            <div class="col-md-3 col-sm-6" style="max-width: 100% !important;">
+                                <!--<p style="font-size: 24px; font-weight: 600; text-align: center;  margin-bottom: 30px;">Boomerang</p>-->
+
+                                <blockquote class="instagram-media" data-instgrm-captioned
+                                    data-instgrm-permalink="https://www.instagram.com/reel/ChS4WEHFnKE/?utm_source=ig_embed&amp;utm_campaign=loading"
+                                    data-instgrm-version="14"
+                                    style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+                                    <div style="padding:16px;"> <a
+                                            href="https://www.instagram.com/reel/ChS4WEHFnKE/?utm_source=ig_embed&amp;utm_campaign=loading"
+                                            style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;"
+                                            target="_blank">
+                                            <div style=" display: flex; flex-direction: row; align-items: center;">
+                                                <div
+                                                    style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;">
+                                                </div>
+                                                <div
+                                                    style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+                                                    <div
+                                                        style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;">
+                                                    </div>
+                                                    <div
+                                                        style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div style="padding: 19% 0;"></div>
+                                            <div style="display:block; height:50px; margin:0 auto 12px; width:50px;">
+                                                <svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1"
+                                                    xmlns="http://www.w3.org/2000/svg"
+                                                    xmlns:xlink="http://www.w3.org/1999/xlink">
+                                                    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                                        <g transform="translate(-511.000000, -20.000000)"
+                                                            fill="#000000">
+                                                            <g>
+                                                                <path
+                                                                    d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631">
+                                                                </path>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </svg>
+                                            </div>
+                                            <div style="padding-top: 8px;">
+                                                <div
+                                                    style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+                                                    View this post on Instagram</div>
+                                            </div>
+                                            <div style="padding: 12.5% 0;"></div>
+                                            <div
+                                                style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+                                                <div>
+                                                    <div
+                                                        style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+                                                    </div>
+                                                    <div
+                                                        style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+                                                    </div>
+                                                    <div
+                                                        style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+                                                    </div>
+                                                </div>
+                                                <div style="margin-left: 8px;">
+                                                    <div
+                                                        style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;">
+                                                    </div>
+                                                    <div
+                                                        style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)">
+                                                    </div>
+                                                </div>
+                                                <div style="margin-left: auto;">
+                                                    <div
+                                                        style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);">
+                                                    </div>
+                                                    <div
+                                                        style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);">
+                                                    </div>
+                                                    <div
+                                                        style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div
+                                                style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;">
+                                                <div
+                                                    style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;">
+                                                </div>
+                                                <div
+                                                    style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;">
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <p
+                                            style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+                                            <a href="https://www.instagram.com/reel/ChS4WEHFnKE/?utm_source=ig_embed&amp;utm_campaign=loading"
+                                                style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;"
+                                                target="_blank">A post shared by 360 Spinner &amp; Mirror Booth
+                                                (@puzzlebooth)</a>
+                                        </p>
+                                    </div>
+                                </blockquote>
+                                <script async src="//www.instagram.com/embed.js"></script>
+                                <!--<p style="font-size: 24px; font-weight: 600; text-align: center; color: #ff3465; margin-bottom: 30px;">Photo</p>-->
+                            </div>
+                            <!--<div class="col-md-3 col-sm-12">-->
+                            <!--    <div class="photoBoothBox3 boothBox">-->
+                            <!--        <p style="font-size: 24px; font-weight: 600; text-align: center;  margin-bottom: 30px;">Boomerang</p>-->
+
+                            <!--    </div>-->
+                            <!--</div>-->
+
+                        </div>
+                    </div>
+            </div>
+        </section>
+        <section class="newSection" style="background-color: #FFFFFF;">
+            <div class="container">
+                    <h2 style="text-align: center;">
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Our photos booths </span>
+                        </span>
+                        <br>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>
+                                    GALLERY
+                                </strong>
+                            </span>
+                        </span>
+                    </h2>
+                    <div class="gallery-image">
+                        <div class="img-box">
+                            <img src="Images/album4.jpg" alt="mirror booth photo template" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#CustomDesign</p>
+                                    <p class="opacity-low">Custom photo design</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album5.jpg" alt="mirror booth in outdoor" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Jeita</p>
+                                    <p class="opacity-low">Classic gold frame</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album6.jpg" alt="mirror booth" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Kempinski</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album7.jpg" alt="mirror booth" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Jeita</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album8.jpg" alt="photo booth" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Palmier</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album9.jpg" alt="photo booth" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Tawaheen</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album10.jpg" alt="photo booth" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Life</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album11.jpg" alt="photo booth in lebanon" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Palmier</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album12.jpg" alt="light for photo booth" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Palmier</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album13.jpg" alt="day wedding photo booth" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#2021</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album14.jpg" alt="group on photo booth" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>#Fun</p>
+                                    <p class="opacity-low">Mirror Booth</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-box">
+                            <img src="Images/album8.jpg" alt="" />
+                            <div class="transparent-box">
+                                <div class="caption">
+                                    <p>Vintage</p>
+                                    <p class="opacity-low">Cinematic</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+
+        </section>
+
+        <section class="clients">
+            <div class="container">
+
+            </div>
+        </section>
+        <!-- <section class="sectionRates" id="testimonials">
+            <div class="container">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Customers</span>
+                        </span>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>
+                                    Testimonials <span style="font-size: 0.8em !important">💰</span>
+                                </strong>
+                            </span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="700" data-animation-type="fadeIn" class="animated fadeIn"
+                        data-triggered="true" style="margin-bottom: 0px">
+                        At PuzzleBooth, we pride ourselves on offering competitive prices for our services. Our
+                        all-inclusive flat rate options are designed to make it easy and simple for you to plan your
+                        event, without breaking the bank.<br> We understand that there are many options available to you
+                        when it comes to event planning, but we believe that our combination of affordable prices and
+                        exceptional service make us the best choice. So if you're looking for a great value for your
+                        photobooth needs, consider PuzzleBooth.
+                    </p>
+            </div>
+
+            <div data-romw-token="USYwxOpvWTwuXrq1LJuMZtoa50qNmpV6D0zMD77s4WjQHhXCd3"></div>
+            <script src="https://reviewsonmywebsite.com/js/v2/embed.js?id=cc9a83f5fde190624e3b50593506d00e"
+                type="text/javascript"></script>
+
+
+        </section> -->
+        <section class="newSection" style="background-color: #FFFFFF;">
+            <div class="container">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Don't Sweat It</span>
+                        </span>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>
+                                    Just Smile <span style="font-size: 0.8em !important">🤠</span>
+                                </strong>
+                            </span>
+                        </span>
+                    </h2>
+                    <h3 data-animation-delay="300" data-animation-type="slideDown">Any Time, Any Place, Any Where
+                        (Almost)</h3>
+
+                    <p data-animation-delay="400" data-animation-type="fadeIn">
+                        Our photo booths are perfect for weddings
+                        corporate events, expos, conferences, festivals,
+                        <br> birthday
+                        parties, all parties full stop, New Years Eve. Let's be honest, we don't really mind. If
+                        you're doing
+                        <br> something fun, you probably should have us there.
+                    </p>
+
+                    <div class="row no-gutters row-eq-height">
+                        <div class="col-md-4 col-sm-12">
+                            <!-- <div class="justSimpleBoxe" onclick="playVideo('videoStrategyAnd')"></div> -->
+                            <div class="justSimpleBoxe">
+                                <div class="image-box">
+                                    <img src="Images/strategyand.png" class="img-fluid"
+                                        alt="Corporate party photobooth">
+                                </div>
+                                <div class="buttomBox">
+                                    <a>#SuperSlowMotion</a>
+                                    <p>
+                                        We work with some of the best wedding venues and planners in the industry and
+                                        they all
+                                        agree - our photo booths are hands downs the best way to keep your guests
+                                        entertained
+                                        at your wedding event.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <div class="justSimpleBoxe" onclick="playVideo('videoOreal')">
+                                <div class="image-box">
+                                    <img src="Images/loreal.png" class="img-fluid" alt="Event Photobooth Hire Lebanon">
+                                </div>
+                                <div class="buttomBox">
+                                    <a>#HighQuality</a>
+                                    <p>
+                                        No event is too big or too small. We love bringing fun during corporate parties
+                                        with our
+                                        kicks photobooths.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <div class="justSimpleBoxe" onclick="playVideo('videoThisYear')">
+                                <div class="image-box">
+                                    <img src="Images/2023.png" class="img-fluid" alt="Party Photobooth Hire Lebanon">
+                                </div>
+                                <div class="buttomBox">
+                                    <a href="javascript:void(0)">#2023</a>
+                                    <p>
+                                        Lets face it, it's not a party without a photo booth. We should know-we've been
+                                        at some
+                                        of the biggest and best parties you could ever imagine. Give your guests
+                                        something to
+                                        rare about for years to come.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </section>
+        <section class="sectionRates">
+
+            <div class="container" id="rates">
+                    <h2>
+                        <span>
+                            <span data-animation-delay="500" data-animation-type="slideUp">Our</span>
+                        </span>
+                        <span>
+                            <span data-animation-delay="300" data-animation-type="slideUp">
+                                <strong>
+                                    Booth Packages <span style="font-size: 0.8em !important">💰</span>
+                                </strong>
+                            </span>
+                        </span>
+                    </h2>
+                    <p data-animation-delay="700" data-animation-type="fadeIn" class="animated fadeIn"
+                        data-triggered="true" style="margin-bottom: 0px">
+                        At PuzzleBooth, we pride ourselves on offering competitive prices for our services. Our
+                        all-inclusive flat rate options are designed to make it easy and simple for you to plan your
+                        event, without breaking the bank.<br> We understand that there are many options available to you
+                        when it comes to event planning, but we believe that our combination of affordable prices and
+                        exceptional service make us the best choice. So if you're looking for a great value for your
+                        photobooth needs, consider PuzzleBooth.
+                    </p>
+                    <div class="row" id="products">
+                        <div class="col-md-4 col-sm-12">
+                            <div class="ratesBox">
+                                    <h3>
+                                        360
+                                        <span>Spinner</span>
+                                    </h3>
+                                    <!--<a href="javascript:void(0)" ng-click="openForm('360 Spinner')">Starting from 300 USD</a>-->
+                                    <ul>
+                                        <li>360 videobooth</li>
+                                        <li>Customized frame design</li>
+                                        <li>Instant delivery</li>
+                                        <li>Custom background music</li>
+                                        <li>
+                                            Unlimited videos
+                                        </li>
+                                        <li>High Definition</li>
+                                        <li>Dedicated operator</li>
+                                        <li>Quick installation</li>
+                                    </ul>
+                                    <p> </p>
+                                    <span class="book-btn booknow">
+                                        <a href="javascript:void(0)" data-ng-click="openForm('360 Spinner')"
+                                            class="btn text-link booknow">More info</a>
+                                    </span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <div class="ratesBox">
+                                    <h3>
+                                        Mirror
+                                        <span>Booth</span>
+                                    </h3>
+                                    <!--<a href="javascript:void(0)" ng-click="openForm('Mirror Booth')">Starting from 350 USD</a>-->
+                                    <ul>
+                                        <li>Mirror photo booth</li>
+                                        <li>Customized frame design</li>
+                                        <li>Red carpet</li>
+                                        <li>Socially connected</li>
+                                        <li>
+                                            Unlimited prints
+                                            <span></span>
+                                        </li>
+                                        <li>Set of props</li>
+                                        <li>Dedicated operator</li>
+                                        <li>Quick installation</li>
+                                    </ul>
+                                    <p> </p>
+                                    <span class="book-btn">
+                                        <a href="javascript:void(0)" data-ng-click="openForm('Mirror Booth')"
+                                            class="btn text-link booknow">More info</a>
+                                    </span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <div class="ratesBox">
+                                    <h3>
+                                        Photo
+                                        <span>Bundle</span>
+                                    </h3>
+                                    <!--<a href="javascript:void(0)" ng-click="openForm('PartyBox Original')">Starting from 550 USD</a>-->
+                                    <ul>
+                                        <li>Mirror Photobooth</li>
+                                        <li>360 spinner</li>
+                                        <li>Unlimited videos</li>
+                                        <li>
+                                            Unlimited prints
+                                            <span></span>
+                                        </li>
+                                        <li>Digital deliveries</li>
+                                        <li>Set of props</li>
+                                        <li>Dedicated operator</li>
+                                        <li>Quick installation</li>
+                                    </ul>
+                                    <p> </p>
+                                    <span class="book-btn">
+                                        <a href="javascript:void(0)" data-ng-click="openForm('PartyBox Original')"
+                                            class="btn text-link booknow">More info</a>
+                                    </span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <div class="ratesBox">
+                                    <h3>
+                                        Mosaic
+                                        <span>Bundle</span>
+                                    </h3>
+                                    <!--<a href="javascript:void(0)" ng-click="openForm('360 Spinner')">Starting from 300 USD</a>-->
+                                    <ul>
+                                        <li>Mosaic photo booth</li>
+                                        <li>Mirror photo booth</li>
+                                        <li>Audio guestbook</li>
+                                    </ul>
+                                    <p> </p>
+                                    <span class="book-btn booknow">
+                                        <a href="javascript:void(0)" ng-click="openForm('360 Spinner')"
+                                            class="btn text-link booknow">More info</a>
+                                    </span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <div class="ratesBox">
+                                    <h3>
+                                        King
+                                        <span>Bundle</span>
+                                    </h3>
+                                    <!--<a href="javascript:void(0)" ng-click="openForm('Mirror Booth')">Starting from 350 USD</a>-->
+                                    <ul>
+                                        <li>Mirror photo booth</li>
+                                        <li>Mosaic photo booth</li>
+                                        <li>360 spinner</li>
+                                        <li>Memories book</li>
+                                        <li>Audio Guestbook</li>
+                                    </ul>
+                                    <p> </p>
+                                    <span class="book-btn">
+                                        <a href="javascript:void(0)" data-ng-click="openForm('Mirror Booth')"
+                                            class="btn text-link booknow">More info</a>
+                                    </span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <div class="ratesBox">
+                                    <h3>
+                                        Photo
+                                        <span>Bundle</span>
+                                    </h3>
+                                    <!--<a href="javascript:void(0)" ng-click="openForm('PartyBox Original')">Starting from 550 USD</a>-->
+                                    <ul>
+                                        <li>Mirror Photo booth</li>
+                                        <li>Audio Guestbook</li>
+                                        <li>Unlimited prints
+                                            <span></span>
+                                        </li>
+                                    </ul>
+                                    <p> </p>
+                                    <span class="book-btn">
+                                        <a href="javascript:void(0)" data-ng-click="openForm('PartyBox Original')"
+                                            class="btn text-link booknow">More info</a>
+                                    </span>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+        <section class="highlight-cta press iboothme">
+            <h2 class="visuallyhidden">
+                A pocket-friendly photo booth
+                <strong>PartyBox</strong>
+            </h2>
+                <h3 class="title" style="margin-bottom: 30px !important;">
+                    <span>
+                        <span data-animation-delay="300" data-animation-type="slideUp">
+                            Looking for more videos and pictures of our beautiful photo booths? <br>Check us on
+                            Instagram
+                        </span>
+                    </span>
+
+                </h3>
+                <div>
+                    <!--<h3 class="subtitle" style="display: inline-block !important;">-->
+                    <!--    <span>-->
+                    <!--        <span style=" margin-top: 15px !important;" data-animation-delay="500" data-animation-type="slideUp">-->
+                    <!--            Check us on Instagram </a>-->
+                    <!--        </span>-->
+                    <!--    </span>-->
+                    <!--</h3>-->
+                    <br>
+                    <span class="visit-btn">
+                        <a href="https://instagram.com/puzzlebooth" class="btn text-link" target="_blank">Visit
+                            @PuzzleBooth</a>
+                    </span>
+                </div>
+
+        </section>
+    </main>
+    <aside class="dyn-cart">
+        <a class="btn soldout closeM" href=".html">
+            <span class="booking-form-text" ng-show="!response_success">Tell us more about your event</span>
+            <span class="booking-form-text" ng-show="response_success">We’ve got your back! <span
+                    style="font-size: 18px !important">👋</span></span>
+            <i class="fas fa-times" data-ng-click="closeForm()"></i>
+        </a>
+        <div class="full cart-wrapper">
+            <form autocomplete="off" name="userForm" id="userForm" action="contact.php" method="post"
+                ng-submit="sendMail()" class="" novalidate>
+                <div ng-show="!response_success">
+                    <div class="frm-cont">
+                        <label class="visuallyhidden">Name</label>
+                        <small ng-show="userForm.Name.$invalid && !userForm.Name.$pristine" class="error-msg">Enter
+                            name</small>
+                        <input type="text" name="Name" id="bookName" value="" placeholder="Name" required
+                            ng-model="request.Name" />
+                    </div>
+                    <div class="frm-cont">
+                        <label class="visuallyhidden">Email</label>
+                        <small ng-show="userForm.Email.$invalid && !userForm.Email.$pristine" class="error-msg">Enter
+                            valid email address</small>
+                        <input type="email" name="Email" placeholder="Email" required ng-model="request.Email" />
+                    </div>
+                    <div class="frm-cont">
+                        <label class="visuallyhidden">Mobile/Contact</label>
+                        <small ng-show="userForm.Contact.$invalid && !userForm.Contact.$pristine"
+                            class="error-msg">Enter contact number</small>
+                        <input type="text" name="Contact" id="Contact" value="" placeholder="Mobile" required
+                            ng-model="request.Contact" />
+                    </div>
+                    <div class="frm-cont">
+                        <label class="visuallyhidden"></label>
+                        <select class="products" name="Product" required ng-model="request.Product">
+                            <option selected="selected">Select Product</option>
+                            <option>360 Spinner</option>
+                            <option>Mirror Booth</option>
+                            <option>Both</option>
+                        </select>
+                    </div>
+                    <div class="frm-cont">
+                        <label class="visuallyhidden">Event Date</label>
+                        <small ng-show="userForm.Date.$invalid && !userForm.Date.$pristine" class="error-msg">Enter
+                            date</small>
+                        <input type="text" name="Date" id="bookDate" class="datepicker" my-datepicker
+                            placeholder="Event Date" required ng-model="request.Date" />
+                    </div>
+                    <div class="frm-cont" style="text-align: center;">
+                        <small style="color: #ff3465;" ng-show="waiting">Please wait....</small>
+                        <input ng-disabled="userForm.$invalid" type="submit" class="btn bookBtn btn--large"
+                            value="Submit" />
+                    </div>
+                </div>
+                <div ng-show="response_success" class="">
+                    <p>
+                        We will get in touch with you shortly to make your party
+                        <strong style="color: #ff3465!important">shine</strong>
+                    </p>
+                    <p>
+                        Feel like talking? We won't bite 😊
+                    </p>
+                    <p>
+                        <strong><a style="color: #ff3465!important" href="tel:+96171189179">+96171 189 179</a></strong>
+                    </p>
+                </div>
+            </form>
+        </div>
+    </aside>
+    <footer class="partyFooter" id="contact">
+
+        <div class="container">
+                <div class="row">
+
+                    <div class="col-md-12 col-sm-12">
+                        <div class="row">
+                            <div class="col-md-3 col-sm-12">
+                                <div class="footPhone">
+                                    <a href="http://wa.me/96171189179">
+                                        <span>
+                                            <i class="fa fa-whatsapp"></i>
+                                        </span>
+                                    </a>
+                                    <h4>WHATSAPP</h4>
+                                    <p></p>
+                                    <p>
+                                        <a style="color: #808080 !important" href="http://wa.me/96171189179">Chat with
+                                            us!</a>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-12">
+                                <div class="footPhone">
+                                    <a href="tel:+96171189179">
+                                        <span>
+                                            <i class="fas fa-phone"></i>
+                                        </span>
+                                    </a>
+                                    <h4>PHONE</h4>
+                                    <p></p>
+                                    <p>
+                                        <a style="color: #808080 !important" href="tel:+96171189179">+961 71 189 179</a>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-12">
+                                <div class="footPhone">
+                                    <a href="https://goo.gl/maps/8sCaSwLcLM6twu4b9" target="_blank">
+                                        <span>
+                                            <i class="fas fa-map-marker-alt"></i>
+                                        </span>
+                                    </a>
+                                    <h4>LOCATION</h4>
+                                    <p>
+                                        Riad Soloh Street near Bank Audi,
+                                        <br> Saida, Lebanon
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-12">
+                                <div class="footPhone">
+                                    <a href="mailto:info@puzzleslb.com">
+                                        <span>
+                                            <i class="far fa-envelope"></i>
+                                        </span>
+                                    </a>
+                                    <h4>EMAIL</h4>
+                                    <p>
+                                        <a style="color: #808080 !important"
+                                            href="mailto:info@puzzleslb.com">info@puzzleslb.com</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+    </footer>
+
+    <div class="FooterBottom">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-sm-12">
+                    <div class="footBleft">
+                        <p>Follow Us</p>
+                        <a href="https://www.facebook.com/">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/puzzlebooth">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-sm-12">
+                    <div class="footerNright">
+                            <p>
+                                Copyright &copy; 2024 PuzzleBooth - Photo booth rental Lebanon.
+                            </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade bd-example-modal-md modal-video" id="video-modal" tabindex="-1" role="dialog"
+        aria-labelledby="modal-footer" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-zoom" role="document">
+            <div class="modal-content">
+                <div class="close-icon" data-dismiss="modal" aria-label="Close"></div>
+                <div class="modal-body">
+                    <div class="embed-responsive embed-responsive-16by9">
+                        <iframe id="video-iframe" class="embed-responsive-item" src="#" allow="autoplay"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/js/bootstrap.min.js"></script>
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.3/angular.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.9"></script>
+    <script type="text/javascript" src="Scripts/theme3860.js?v=1"></script>
+    <script type="text/javascript" src="Scripts/layout3860.js?v=1"></script>
+    <script type="text/javascript" src="Scripts/contact3860.js?v=1"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QJ5GKT6KHZ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-QJ5GKT6KHZ');
+    </script>
+
+</body>
+
+</html>
